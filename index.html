@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Roti Revo Bakery</title>
+
+    <!-- CSS External File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <!-- Header Content -->
+    <header class="main-header p-[8px]">
+        <!-- Logo Website -->
+        <div class="main-logo"></div>
+
+        <!-- Navigation Menu -->
+        <nav class="flex gap-1">
+            <a class="border rounded p-2" href="#home-section">Home</a>
+            <a class="border rounded p-2" href="#profile-section">Our Profile</a>
+            <a class="border rounded p-2" href="#portfolio-section">Portfolio</a>
+            <a class="border rounded p-2" href="#message-section">Message Us</a>
+        </nav>
+    </header>
+
+    <hr />
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home -->
+        <section id="home-section" class="hero-section p-4 min-h-[500px]">
+            <h1 class="text-3xl font-bold mb-4"><span id="greet-name"></span>Selamat Datang di Revo Bakery</h1>
+            <p class="text-lg">Revo Bakery adalah toko roti terbaik bandung dengan berbagai pilihan rasa.</p>
+            <p><em>Catatan: ini hanyalah contoh page, bukan toko sebenarnya.</em></p>
+            <div class="slider-container">
+    <div class="slider">
+    <div class="slide active"><img src="https://fruitbasket.limepack.com/blog/wp-content/uploads/2024/06/assorted-pastries-arranged-in-dispaly.jpg"></div>
+    <div class="slide"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/65/e4/0d/panaderia-tradicional.jpg?w=900&h=500&s=1"></div>
+    <div class="slide"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/1e/f8/14/i-was-just-overwhelm.jpg?w=900&h=500&s=1"></div>
+    <div class="slide"><img src="https://d23hgm0tds3lcv.cloudfront.net/wp-content/uploads/2022/11/22-10-Wholesale-Bakery-Bread-Pastry-WEB-0233-Edit-1.jpg"></div>
+</div>
+
+    <button class="nav-btn prev" onclick="prevSlide()">&#10094;</button>
+    <button class="nav-btn next" onclick="nextSlide()">&#10095;</button>
+</div>
+        </section>
+
+        <hr />
+
+        <!-- Our Profile -->
+        <section id="profile-section" class="profile-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">Our Profile</h2>
+            <p class="text-lg">Revo Bakery Memiliki banyak pilihan rasa dan juga jenis roti untuk Anda.</p>
+            <ul>
+                <li>
+                    Contact: 085312345678
+                    <li>Alamat: Jalan Hasanudin nomor 71 Kota bandung
+                        <li>Email: revobakery@gmail.com</li>
+                    </li>
+                </li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <!-- Portfolio -->
+        <section id="portfolio-section" class="portfolio-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">Portfolio</h2>
+            <p class="text-lg">Kesuksesan dan prestasi dari Revo Bakery</p>
+            <li>Toko roti terbaik bandung 2023
+                <li>UMKM manajemen terbaik kota bandung 2024
+                    <li>Top brands instagram competition UMKM 2025</li>
+                </li>
+            </li>
+        </section>
+
+        <hr />
+
+        <!-- Message Us -->
+        <section id="message-section" class="message-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">Message Us</h2>
+            <p class="text-lg">Kirimkan pesan kepada kami untuk kritik dan saran.</p>
+
+            <form>
+                <label for="name" class="block mb-2">Nama:</label>
+                <input type="text" id="name-input" name="name" class="border p-2 mb-4 w-full" required>
+
+                <label for="email" class="block mb-2">Alamat Email:</label>
+                <input type="email" id="email-input" name="email" class="border p-2 mb-4 w-full" required>
+
+                <label for="message" class="block mb-2">Pesan:</label>
+                <textarea id="message-input" name="message" class="border p-2 mb-4 w-full" rows="4" required></textarea>
+            </form>
+
+            <button onclick="validateForm();" class="bg-blue-500 text-white p-2 rounded">Send Message</button>
+        </section>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <div class="footer-content p-4 text-center">
+            <p class="text-sm">&copy; 2025 Toko Roti Revo Bakery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Javascript External File -->
+    <script src="js/script.js"></script>
+    
+</body>
+
+</html>

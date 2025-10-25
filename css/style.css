@@ -1,0 +1,90 @@
+/* =============== GLOBAL COLOR =============== */
+body {
+    background-color: #001a4d; /* Untuk background */
+    color: white; /* Untuk warna teks */
+}
+
+/* =============== NAVIGATION MENU =============== */
+nav a {
+    background-color: red; /* Untuk Background */
+    border: 2px solid #39ff14; /* Untuk border */
+    color: white; /* Teks menu putih */
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ff4d4d; /* untuk hover */
+}
+
+/* =============== LOGO =============== */
+.main-logo {
+    height: 70px;
+    width: 70px;
+    background-color: rgb(23, 9, 231);
+    border-radius: 50%;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/5/53/Logo_revou.png);
+    background-size: cover;
+}
+
+/* =============== HEADER =============== */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* =============== SLIDER =============== */
+.slider {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NAV BUTTONS (Optional: Tambahkan jika ingin tombol panah terlihat lebih jelas) */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    font-size: 24px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
